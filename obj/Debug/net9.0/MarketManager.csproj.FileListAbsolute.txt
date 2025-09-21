@@ -1,0 +1,14 @@
+D:\VS_Code_Proj\Market\MarketManager\bin\Debug\net9.0\MarketManager.exe
+D:\VS_Code_Proj\Market\MarketManager\bin\Debug\net9.0\MarketManager.deps.json
+D:\VS_Code_Proj\Market\MarketManager\bin\Debug\net9.0\MarketManager.runtimeconfig.json
+D:\VS_Code_Proj\Market\MarketManager\bin\Debug\net9.0\MarketManager.dll
+D:\VS_Code_Proj\Market\MarketManager\bin\Debug\net9.0\MarketManager.pdb
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.AssemblyInfoInputs.cache
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.AssemblyInfo.cs
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.csproj.CoreCompileInputs.cache
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.dll
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\refint\MarketManager.dll
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.pdb
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\MarketManager.genruntimeconfig.cache
+D:\VS_Code_Proj\Market\MarketManager\obj\Debug\net9.0\ref\MarketManager.dll
